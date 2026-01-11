@@ -1,0 +1,191 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #fafafa;
+}
+
+.screen {
+  min-height: 100vh;
+  padding: 24px;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.screen.active {
+  display: flex;
+}
+
+/* Buttons */
+button {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 16px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"] {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-top: 12px;
+  width: 80%;
+  max-width: 300px;
+  text-align: center;
+}
+input[type="radio"] {
+  width: auto;
+  margin: 0;
+}
+
+
+/* Images */
+.gift-image {
+  width: 90%;
+  max-width: 320px;
+  border-radius: 16px;
+  margin: 16px 0;
+}
+
+/* Letter Box */
+.letter {
+  background: rgba(255,255,255,0.85);
+  padding: 20px;
+  border-radius: 16px;
+  max-width: 340px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  line-height: 1.6;
+  text-align: left;
+}
+
+/* Puzzle Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.grid div {
+  width: 80px;
+  height: 80px;
+  background: #ddd;
+  border-radius: 12px;
+  font-size: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+/* =======================
+   QUIZ: ONE BOX, LEFT ALIGNED OPTIONS
+======================= */
+
+#quiz {
+  width: 100%;
+  max-width: 360px;
+  background: rgba(255,255,255,0.9);
+  padding: 18px;
+  border-radius: 16px;
+  margin: 16px auto;
+  align-self: stretch;
+}
+
+/* Each option */
+#quiz label {
+  display: flex;              /* puts bullet + text in same row */
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;                  /* space between bullet and text */
+  width: 100%;
+  text-align: left;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+/* Radio */
+#quiz input[type="radio"] {
+  margin: 0;
+  flex-shrink: 0;             /* prevents bullet from moving */
+}
+
+/* Question centered */
+#quiz p {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+/* Optional: light hover */
+#quiz label:hover {
+  background: rgba(0,0,0,0.04);
+  border-radius: 6px;
+}
+
+#quiz label span {
+  display: inline-block;
+  text-align: left;
+}
+
+/* =======================
+   🎨 COLOR THEMES
+   ======================= */
+
+/* ENTRY */
+#entry {
+  background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+  color: #4a0033;
+}
+
+/* LEVEL 1 */
+.level-1 {
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  color: #0d47a1;
+}
+
+/* GIFT 1 */
+.gift-1 {
+  background: linear-gradient(135deg, #f3e5f5, #e1bee7);
+  color: #4a148c;
+}
+
+/* LEVEL 2 */
+.level-2 {
+  background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+  color: #1b5e20;
+}
+
+/* GIFT 2 */
+.gift-2 {
+  background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+  color: #e65100;
+}
+
+/* LEVEL 3 */
+.level-3 {
+  background: linear-gradient(135deg, #ede7f6, #d1c4e9);
+  color: #311b92;
+}
+
+/* GIFT 3 */
+.gift-3 {
+  background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+  color: #880e4f;
+}
+
+/* FINAL */
+.final {
+  background: linear-gradient(135deg, #212121, #424242);
+  color: #fce4ec;
+}

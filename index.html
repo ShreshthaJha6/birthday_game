@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Lorem</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+    <!--ENTRY SCREEN-->
+    <section id="entry" class="screen active">
+        <h1>Lorem ipsum dolor</h1>
+        <p>Enter the secret code</p>
+        <input type="password" id="secretCode" placeholder="Secret Code"/>
+        <button onclick="checkCode()">Enter</button>
+    </section>
+
+    <!--LEVEL 1:Quiz-->
+    <section id="level1" class="screen level-1">
+        <h2>Level 1: Lorem ipsum dolor🤔</h2>
+        <div id="quiz">
+            <!--quiz comes in dynamically-->
+        </div>
+        <button id="submitQuiz">Submit</button>
+        <p id="quizResult"></p>
+    </section>
+
+    <!--GIFT 1:Collage-->
+    <section id="gift1" class="screen gift-1">
+        <h2>lorem ipsum</h2>
+        <img src="assets/images/cat.png" class="gift-image"/>
+        <p>Lorem ipsum dolor🎊</p>
+        <button onclick="showScreen('level2')">Next Level</button>
+    </section>
+
+    <!--LEVEL 2:Puzzle-->
+    <section id="level2" class="screen level-2">
+        <h2>Level 2: Lorem ipsum dolor</h2>
+        <p>Tap all the hearts</p>
+        <div class="grid" id="heartGrid"></div>
+        <p id="puzzleStatus"></p>
+    </section>
+
+    <!--GIFT 2:Letter-->
+    <section id="gift2" class="screen gift-2">
+        <h2>lorem ipsum</h2>
+        <div class="letter">
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ex lacus, condimentum nec pharetra in, condimentum et orci. 
+                Nullam tempus dui sed dolor sagittis, nec bibendum est dignissim. Etiam nec justo sed massa tincidunt condimentum vel et elit. Suspendisse efficitur dapibus ultricies. 
+                Proin scelerisque consequat augue eget cursus. Cras semper condimentum justo at aliquam. Aliquam vitae volutpat nisl. Sed ac nisi vel purus pharetra tempus. 
+                Phasellus eu pharetra dui, eu ultricies neque. Phasellus diam neque, venenatis ut dolor a, ultricies suscipit massa. Mauris dictum mi a dapibus dictum. 
+                Vivamus ornare velit rhoncus sagittis gravida. Duis et ipsum imperdiet, maximus mi sit amet, iaculis arcu. Nulla vel augue in nisl commodo accumsan.<br><br>
+
+                Sed fringilla ac felis et venenatis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. 
+                Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nam ac neque orci. 
+                Etiam enim orci, gravida nec est cursus, vulputate pellentesque nulla. Duis tincidunt nibh ut justo sodales finibus. Duis rutrum in sem euismod varius.<br><br>
+            </p>
+        </div>
+        <button onclick="showScreen('level3')">Next Level</button>
+    </section>
+
+    <!--LEVEL 3: Audio-->
+    <section id="level3" class="screen level-3">
+        <h2>Level 3: lorem ipsum🎧</h2>
+        <p>password🔐</p>
+        <input type="password" id="audioCode" placeholder="Enter here..."/>
+        <button onclick="unlockAudio()">Unlock</button>
+        <p id="audioStatus"></p>
+    </section>
+
+    <!--GIFT 3: VM-->
+    <section id="gift3" class="screen gift-3">
+        <h2>lorem ipsum</h2>
+        <audio controls>
+            <source src="assets/audio/audio.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        <button onclick="showScreen('final')">Final Surprise</button>
+    </section>
+
+    <!--FINAL SURPRISE-->
+    <section id="final" class="screen final">
+        <h1>Lorem ipsum dolor</h1>
+        <img src="assets/images/final.png" class="gift-image"/>
+        <p>lorem ipsum</p>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
